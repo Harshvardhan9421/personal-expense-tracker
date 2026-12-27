@@ -1,24 +1,29 @@
-# Personal Expense Tracker
+# Personal Expense Tracker 💰
 
-A Python-based desktop application designed to manage personal income and expenses, track financial transactions, and generate PDF reports.
+A Python-based desktop application designed to manage personal income and expenses, maintain transaction records, calculate financial summaries, and generate PDF reports.
+
+## Application Screenshot
+
+![Personal Expense Tracker Dashboard](screenshots/dashboard.png)
 
 ## Features
 
-- **Dashboard:** View total income, total expenses, and available balance.
+- **Financial Dashboard:** Displays total income, total expenses, and available balance.
 - **Income Management:** Add and manage income transactions.
 - **Expense Management:** Record and categorize daily expenses.
-- **Transaction History:** View and manage financial records.
-- **SQLite Database:** Store financial data persistently.
-- **PDF Reports:** Generate downloadable PDF reports containing financial summaries and transaction details.
-- **Input Validation:** Validate transaction amounts and descriptions.
-- **Expense Highlighting:** Identify high-value expenses.
+- **Transaction History:** View all financial transactions in an interactive table.
+- **SQLite Database:** Store transaction records persistently.
+- **PDF Report Generation:** Export financial summaries and transaction history as PDF reports.
+- **Record Management:** Select and delete individual transactions.
+- **Input Validation:** Prevent invalid or non-positive transaction amounts.
+- **Expense Highlighting:** Highlight expenses above ₹500.
 
 ## Technologies Used
 
-- Python
-- Tkinter
-- SQLite3
-- FPDF (if used by the PDF implementation)
+- Python 3
+- Tkinter and ttk (GUI)
+- SQLite3 (Database)
+- FPDF2 (PDF Report Generation)
 
 ## Project Structure
 
@@ -27,7 +32,11 @@ Personal-Expense-Tracker/
 │
 ├── expense_tracker.py
 ├── requirements.txt
-└── README.md
+├── README.md
+├── .gitignore
+│
+└── screenshots/
+    └── dashboard.png
 ```
 
 ## Installation and Setup
@@ -35,34 +44,53 @@ Personal-Expense-Tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Harshvardhan9421/personal-expense-tracker.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Personal-Expense-Tracker
+cd personal-expense-tracker
 ```
 
-### 3. Run the application
+### 3. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the application
 
 ```bash
 python expense_tracker.py
 ```
 
-## Application Purpose
+## Database
 
-This project was developed to practice Python programming, GUI development, database management, financial calculations, and PDF report generation.
+The application uses SQLite3 to store transaction details locally. The database is created automatically when the application runs.
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Python application development.
+- GUI development using Tkinter.
+- Database operations using SQLite3.
+- SQL CRUD operations.
+- Financial calculations and input validation.
+- PDF report generation using FPDF2.
 
 ## Future Improvements
 
 - Monthly and yearly financial analytics.
-- Interactive charts and visual reports.
-- Improved dashboard design.
+- Interactive charts and graphs.
 - Budget planning and expense alerts.
+- Transaction search and filtering.
 
 ## Author
 
-**Harshvardhan Rajemahadik**
+**Harshvardhan N Rajemahadik**
 
 B.Tech Computer Science and Engineering Student
+
+GitHub: [Harshvardhan9421](https://github.com/Harshvardhan9421)
