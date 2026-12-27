@@ -4,7 +4,8 @@ A Python-based desktop application designed to manage personal income and expens
 
 ## Application Screenshot
 
-![Personal Expense Tracker Dashboard](screenshots/dashboard.png)
+![Personal Expense Tracker Dashboard](dashboard.png)
+
 ## Features
 
 - **Financial Dashboard:** Displays total income, total expenses, and available balance.
